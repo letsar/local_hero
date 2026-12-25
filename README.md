@@ -2,6 +2,10 @@
 
 [![Pub][pub_badge]][pub]
 
+> [!IMPORTANT]
+> **This package is replaced by [in_motion](https://pub.dev/packages/in_motion)**, and no longer receives updates.
+> Wrap a widget in `Motion`, and it travels to its new place when the layout moves it, without any scope around. It also animates sizes, widgets that come and go, drag to reorder, and shared elements between pages.
+
 A widget which implicitly launches a hero animation when its position changed within the same route.
 
 ![Overview][overview]
